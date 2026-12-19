@@ -4,7 +4,7 @@
 
 To create and display a **DataFrame** using the **Pandas** library in Python from a given dictionary, and apply specific index labels to the rows.
 
----
+
 
 ## 🧠 Algorithm
 
@@ -14,10 +14,10 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 4. **Create DataFrame**: Use `pd.DataFrame()` to create the DataFrame by passing the dictionary and index labels.
 5. **Display Output**: Display the DataFrame using `print()` or by simply calling the DataFrame variable.
 
----
+
 
 ## 💻 Program
-Add code here
+
 
 ## Output
 

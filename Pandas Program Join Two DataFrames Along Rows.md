@@ -4,7 +4,6 @@
 
 To write a Python program using Pandas to **join two DataFrames along rows** (row-wise concatenation) and assign all data to a new DataFrame.
 
----
 
 ## 🧠 ALGORITHM
 
@@ -14,7 +13,7 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 4. **Concatenate DataFrames**: Use `pd.concat()` with `axis=0` to concatenate both DataFrames row-wise.
 5. **Display Result**: Print the new combined DataFrame.
 
----
+
 
 ## 💻 Program
 
